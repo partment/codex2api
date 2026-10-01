@@ -1007,7 +1007,11 @@
       "cacheSimulation": "本地 prompt cache 模擬",
       "cacheSimulationDesc": "Kiro 不回報快取命中。開啟後，上游未提供精確用量時依請求中的 cache_control 斷點估算 cache 讀寫拆分；只影響用量記錄，不減少上游開銷。",
       "saved": "Kiro 設定已儲存"
-    }
+    },
+    "codexPriorityServiceTier": "高餘額自動 Fast",
+    "codexPriorityServiceTierDesc": "帳號排程後，Codex 文字模型在有效額度視窗達到設定的最低剩餘額度時自動使用 Fast。已知不相容的模型會被排除，Payload Rules 可覆寫此值。",
+    "codexPriorityServiceTierMinRemainingRatio": "自動 Fast 最低剩餘額度",
+    "codexPriorityServiceTierMinRemainingRatioDesc": "設為 0% 時不檢查額度快照；大於 0% 時，有效的長週期額度以及存在時的 5 小時視窗都必須至少剩餘此比例。範圍 0-100%，預設 50%。"
   },
   "promptFilter": {
     "requests": {
