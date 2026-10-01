@@ -830,7 +830,7 @@
     "claudeOAuthKeepaliveDesc": "開啟後，惰性模式仍會為具有效 RT 且臨期（到期前 30 分鐘內）的 Claude OAuth 帳號自動續期，包括額度冷卻中的帳號；跳過 API Key、Setup Token、人工停用和已失效帳號，不會解除冷卻或發送探測請求。預設關閉。",
     "quietHoursKeepaliveNotice": "目前已設定背景靜默時段：靜默時段優先級高於 OAuth 保活，靜默期間會暫停 Codex/Claude 背景續期；若靜默時長涵蓋 Claude AT 有效期，AT 將在靜默結束後或首次請求時按需續期。",
     "codexTelemetry": "用戶端遙測（實驗性）",
-    "codexTelemetryDesc": "使用所選用戶端身分傳送模擬的 Codex 分析事件與 OTLP 指標。事件為合成，並非來自真實工具呼叫。預設關閉；可用 CODEX_TELEMETRY_ENABLED=false 在部署層強制關閉。",
+    "codexTelemetryDesc": "使用所選用戶端身分傳送模擬的 Codex 分析事件與 OTLP 指標。事件為合成，並非來自真實工具呼叫。預設關閉；可用 CODEX_TELEMETRY_ENABLED=false 或 CODEX_TELEMETRY_DISABLED=1 在部署層強制關閉。",
     "codexTelemetryTiming": "遙測計時探針（臨時）",
     "codexTelemetryTimingDesc": "僅診斷用：列印 [TELEMETRY-TIMING] 日誌（請求入口、啟動指標建構、串流解析耗時）。預設關閉、關閉時零開銷；也可用 CODEX_TELEMETRY_TIMING_DEBUG=1 開啟。",
     "pricing": {
